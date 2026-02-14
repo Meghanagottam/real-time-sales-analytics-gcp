@@ -1,0 +1,1 @@
+SELECT product, SUM(amount) AS total_sales FROM sales_raw GROUP BY product;
